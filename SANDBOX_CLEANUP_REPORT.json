@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-03T19:31:48.620Z",
+  "generatedAt": "2026-12-05T00:59:09.408Z",
   "policy": {
     "keepBase": "snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip",
     "keepLatest": 3,
@@ -25,25 +25,25 @@
     {
       "id": "snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip",
       "sizeBytes": 1058635891,
-      "lastUsedAt": 1796224055501,
+      "lastUsedAt": 1796326311151,
       "createdAt": 1787168873398,
-      "expiresAt": 1798816055500,
+      "expiresAt": 1798918311150,
       "base": true
     }
   ],
   "stage": "persistent-capacity-ok",
   "persistentCapacitySmoke": {
-    "name": "hrai-persistent-smoke-47185988516",
+    "name": "hrai-persistent-smoke-47458259701",
     "request": {
       "persistent": true,
       "snapshotExpiration": 86400000
     },
     "createStatus": 200,
     "created": true,
-    "createBody": "{\"sandbox\":{\"name\":\"hrai-persistent-smoke-47185988516\",\"currentSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"currentSessionId\":\"sbx_4J0IXS4qkRy6Ta4tWiTYXhmVuPCS\",\"status\":\"running\",\"statusUpdatedAt\":1796326309617,\"persistent\":true,\"workloadType\":\"sandbox\",\"region\":\"iad1\",\"failoverRegions\":[],\"vcpus\":2,\"memory\":4096,\"runtime\":\"node22\",\"architecture\":\"amd64\",\"image\":\"vercel/sandbox/universal@sha256:0e3e3617e824397f170fc7c43ccaa565dd7ac36518e83ead3d41e077cd9f6ec7\",\"timeout\":120000,\"snapshotExpiration\":86400000,\"expiryNotificationLeadTime\":60000,\"keepLastSnapshots\":{\"count\":1,\"expiration\":86400000,\"deleteEvicted\":true},\"cwd\":\"/vercel\",\"createdAt\":1796326309617,\"updatedAt\":1796326309617},\"session\":{\"id\":\"sbx_4J0IXS4qkRy6Ta4tWiTYXhmVuPCS\",\"runtime\":\"node22\",\"architecture\":\"amd64\",\"requestedAt\":1796326309524,\"startedAt\":1796326309560,\"status\":\"running\",\"vcpus\":2,\"memory\":4096,\"timeout\":120000,\"region\":\"iad1\",\"cwd\":\"/vercel\",\"sourceSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"workloadType\":\"sandbox\",\"createdAt\":1796326309524,\"updatedAt\":1796326309572,\"interactivePort\":26661,\"sourceSandboxName\":\"hrai-persistent-smoke-47185988516\",\"projectId\":\"prj_4Ic6K8bRGDMFEfmx83plLe7YJLdu\"},\"routes\":[]}",
+    "createBody": "{\"sandbox\":{\"name\":\"hrai-persistent-smoke-47458259701\",\"currentSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"currentSessionId\":\"sbx_yEWg6S1xp3561NOrpxCPEnFYC6Ru\",\"status\":\"running\",\"statusUpdatedAt\":1796432350093,\"persistent\":true,\"workloadType\":\"sandbox\",\"region\":\"iad1\",\"failoverRegions\":[],\"vcpus\":2,\"memory\":4096,\"runtime\":\"node22\",\"architecture\":\"amd64\",\"image\":\"vercel/sandbox/universal@sha256:0e3e3617e824397f170fc7c43ccaa565dd7ac36518e83ead3d41e077cd9f6ec7\",\"timeout\":120000,\"snapshotExpiration\":86400000,\"expiryNotificationLeadTime\":60000,\"keepLastSnapshots\":{\"count\":1,\"expiration\":86400000,\"deleteEvicted\":true},\"cwd\":\"/vercel\",\"createdAt\":1796432350093,\"updatedAt\":1796432350093},\"session\":{\"id\":\"sbx_yEWg6S1xp3561NOrpxCPEnFYC6Ru\",\"runtime\":\"node22\",\"architecture\":\"amd64\",\"requestedAt\":1796432350004,\"startedAt\":1796432350029,\"status\":\"running\",\"vcpus\":2,\"memory\":4096,\"timeout\":120000,\"region\":\"iad1\",\"cwd\":\"/vercel\",\"sourceSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"workloadType\":\"sandbox\",\"createdAt\":1796432350004,\"updatedAt\":1796432350047,\"interactivePort\":26661,\"sourceSandboxName\":\"hrai-persistent-smoke-47458259701\",\"projectId\":\"prj_4Ic6K8bRGDMFEfmx83plLe7YJLdu\"},\"routes\":[]}",
     "deleteStatus": 200,
     "deleted": true,
-    "deleteBody": "{\"sandbox\":{\"name\":\"hrai-persistent-smoke-47185988516\",\"currentSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"currentSessionId\":\"sbx_4J0IXS4qkRy6Ta4tWiTYXhmVuPCS\",\"status\":\"running\",\"statusUpdatedAt\":1796326309617,\"persistent\":true,\"workloadType\":\"sandbox\",\"region\":\"iad1\",\"failoverRegions\":[],\"vcpus\":2,\"memory\":4096,\"runtime\":\"node22\",\"architecture\":\"amd64\",\"image\":\"vercel/sandbox/universal@sha256:0e3e3617e824397f170fc7c43ccaa565dd7ac36518e83ead3d41e077cd9f6ec7\",\"timeout\":120000,\"snapshotExpiration\":86400000,\"expiryNotificationLeadTime\":60000,\"keepLastSnapshots\":{\"count\":1,\"expiration\":86400000,\"deleteEvicted\":true},\"totalEgressBytes\":0,\"totalIngressBytes\":0,\"totalActiveCpuDurationMs\":0,\"totalDurationMs\":0,\"cwd\":\"/vercel\",\"createdAt\":1796326309617,\"updatedAt\":1796326309617}}"
+    "deleteBody": "{\"sandbox\":{\"name\":\"hrai-persistent-smoke-47458259701\",\"currentSnapshotId\":\"snap_mW7maB1otMUcQXf9G59Y4z4dO6Ip\",\"currentSessionId\":\"sbx_yEWg6S1xp3561NOrpxCPEnFYC6Ru\",\"status\":\"running\",\"statusUpdatedAt\":1796432350093,\"persistent\":true,\"workloadType\":\"sandbox\",\"region\":\"iad1\",\"failoverRegions\":[],\"vcpus\":2,\"memory\":4096,\"runtime\":\"node22\",\"architecture\":\"amd64\",\"image\":\"vercel/sandbox/universal@sha256:0e3e3617e824397f170fc7c43ccaa565dd7ac36518e83ead3d41e077cd9f6ec7\",\"timeout\":120000,\"snapshotExpiration\":86400000,\"expiryNotificationLeadTime\":60000,\"keepLastSnapshots\":{\"count\":1,\"expiration\":86400000,\"deleteEvicted\":true},\"totalEgressBytes\":0,\"totalIngressBytes\":0,\"totalActiveCpuDurationMs\":0,\"totalDurationMs\":0,\"cwd\":\"/vercel\",\"createdAt\":1796432350093,\"updatedAt\":1796432350093}}"
   },
   "persistentSandboxCapacityOk": true
 }
